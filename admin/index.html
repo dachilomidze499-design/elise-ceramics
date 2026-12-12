@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ELISÉ — Admin</title><link rel="icon" type="image/png" href="../assets/elise-emblem.png?v=2"><link rel="shortcut icon" type="image/png" href="../assets/elise-emblem.png?v=2"><link rel="apple-touch-icon" href="../assets/elise-emblem.png?v=2"><link rel="stylesheet" href="css/admin.css"></head>
+<body>
+<main id="login" class="login"><form class="login-card" id="pinForm" novalidate><p class="eyebrow">ELISÉ CERAMICS</p><h1>Studio Admin</h1><input id="pin" name="pin" type="password" inputmode="numeric" maxlength="8" placeholder="PIN" autocomplete="current-password" autofocus><button class="button primary" id="pinSubmit" type="submit">ENTER</button><p id="loginError" role="alert"></p></form></main>
+<main id="dashboard" class="dashboard" hidden><aside class="side"><h2>ELISÉ</h2><nav><button class="active" data-tab="overview">Analytics</button><button data-tab="products">Products & Stock</button><button data-tab="orders">Orders</button><button data-tab="customs">Custom Requests</button><button data-tab="reviews">Reviews</button><button data-tab="content">Live Sync & Offers</button><button data-tab="backup">Backup</button></nav></aside><section class="content"><header class="topbar"><p><span class="live-dot"></span> Live storefront sync</p><button id="logout">Lock</button></header><div id="tabContent"></div></section></main>
+<div class="toast" id="toast"></div>
+<script src="../js/store.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

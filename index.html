@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102442">
+  <title>ELISÉ CERAMICS</title>
+  <link rel="icon" type="image/png" href="assets/elise-emblem.png?v=2">
+  <link rel="shortcut icon" type="image/png" href="assets/elise-emblem.png?v=2">
+  <link rel="apple-touch-icon" href="assets/elise-emblem.png?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <a class="brand" href="#home" aria-label="ELISÉ CERAMICS home">
+      <img class="brand-mark" src="assets/elise-emblem.png?v=2" alt="" width="42" height="42">
+      <span class="brand-name">ELISÉ <small>CERAMICS</small></span>
+    </a>
+
+    <nav class="desktop-links" aria-label="Primary">
+      <a href="#home" data-i18n="home">HOME</a>
+      <a href="#collection" data-i18n="collection">COLLECTION</a>
+      <a href="#about" data-i18n="about">ABOUT</a>
+      <a href="#contact" data-i18n="contact">CONTACT</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="lang-switch" id="langSwitch" type="button" aria-label="Change language"><span class="active">KA</span><b>EN</b></button>
+      <button class="nav-text" id="cartOpen" type="button"><span data-i18n="cart">Cart</span><span class="badge" id="cartCount">0</span></button>
+      <button class="hamburger" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <aside class="menu-panel" id="menuPanel" aria-hidden="true">
+    <button class="menu-close" id="menuClose" type="button" aria-label="Close menu">×</button>
+    <a href="#home" data-i18n="home">HOME</a>
+    <a href="#collection" data-i18n="collection">COLLECTION</a>
+    <a href="#about" data-i18n="about">ABOUT</a>
+    <a href="#contact" data-i18n="contact">CONTACT</a>
+  </aside>
+
+  <main>
+    <section class="hero section-cream" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow" data-i18n="heroEyebrow">Objects for everyday ritual</p>
+        <h1 id="heroTitle">Formed slowly.<br>Made to remain.</h1>
+        <p class="hero-lead" id="heroLead">Small-batch stoneware, shaped by hand and finished with quiet, atmospheric glazes.</p>
+        <a class="button primary" href="#collection" data-i18n="shopCollection">Explore collection</a>
+      </div>
+      <div class="hero-visual reveal" aria-label="Handmade ceramic vessels">
+        <div class="hero-image"></div>
+        <div class="hero-seal">made<br><span>by hand</span></div>
+      </div>
+    </section>
+
+    <section class="discount-section" id="offers">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="limitedOffer">Limited selection</p><h2 data-i18n="discounted">Sale selection</h2></div>
+        <div class="slider-controls"><button id="salePrev" type="button" aria-label="Previous products">←</button><button id="saleNext" type="button" aria-label="Next products">→</button></div>
+      </div>
+      <div class="sale-track" id="saleTrack"></div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="theCollection">The collection</p><h2 data-i18n="objects">Objects of character</h2></div>
+        <span class="result-count" id="resultCount"></span>
+      </div>
+      <div class="filters">
+        <div class="search-wrap"><label class="sr-only" for="searchInput" data-i18n="search">Search works</label><input id="searchInput" type="search" placeholder="Search works" data-i18n-placeholder="search"></div>
+        <select id="categoryFilter" aria-label="Category"><option value="all" data-i18n="allCategories">All categories</option><option value="vases" data-i18n="vases">Vases</option><option value="cups" data-i18n="cups">Cups</option><option value="plates" data-i18n="plates">Plates</option><option value="decor" data-i18n="decor">Decor</option></select>
+        <select id="priceFilter" aria-label="Budget"><option value="all" data-i18n="allPrices">All prices</option><option value="under50" data-i18n="under50">Under 50</option><option value="50to100">50–100 GEL</option><option value="100plus">100+ GEL</option></select>
+        <select id="sortFilter" aria-label="Sort"><option value="newest" data-i18n="newest">Newest</option><option value="low" data-i18n="priceLow">Price: low to high</option><option value="high" data-i18n="priceHigh">Price: high to low</option></select>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="recent-section" id="recentSection">
+      <div class="section-heading"><div><p class="eyebrow" data-i18n="recentlyViewed">Recently viewed</p><h2 data-i18n="revisit">See it again</h2></div></div>
+      <div class="recent-track" id="recentTrack"></div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-image reveal"></div>
+      <div class="about-copy reveal">
+        <p class="eyebrow" data-i18n="aboutEyebrow">The studio</p>
+        <h2 id="aboutTitle">A slower<br>way of making.</h2>
+        <p id="aboutLead">ELISÉ is a small ceramic practice in Georgia, creating functional works with a sculptural sensibility.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="commission-copy">
+        <p class="eyebrow" data-i18n="commissionEyebrow">Bespoke commission</p>
+        <h2 data-i18n="commissionTitle">Crafted for your space.</h2>
+        <p data-i18n="commissionDesc">We create pieces for interiors, exceptional gifts, and personal ideas.</p>
+        <button class="button outline" id="customOpen" type="button" data-i18n="startRequest">Start a request</button>
+      </div>
+      <div class="commission-process">
+        <div class="process-row"><span class="process-number">01</span><div><h3 data-i18n="processIdea">Idea & dimensions</h3><p data-i18n="processIdeaText">A form shaped around your intention.</p></div></div>
+        <div class="process-row"><span class="process-number">02</span><div><h3 data-i18n="processClay">Clay & glaze</h3><p data-i18n="processClayText">Material and finish selected with care.</p></div></div>
+        <div class="process-row"><span class="process-number">03</span><div><h3 data-i18n="processCreation">Handcrafted creation</h3><p data-i18n="processCreationText">Made slowly and finished by hand.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="brand footer-logo"><img class="brand-mark" src="assets/elise-emblem.png?v=2" alt="" width="42" height="42"><span class="brand-name">ELISÉ <small>CERAMICS</small></span></div><p data-i18n="footerDesc">Handmade ceramics for quiet rituals.</p></div>
+      <div><h3 data-i18n="explore">Explore</h3><a href="#home" data-i18n="home">Home</a><a href="#collection" data-i18n="collection">Collection</a><a href="#about" data-i18n="about">About</a><a href="#contact" data-i18n="contact">Contact</a></div>
+      <div><h3 data-i18n="information">Information</h3><button class="footer-link" type="button" data-policy="delivery" data-i18n="deliveryTerms">Delivery terms</button><button class="footer-link" type="button" data-policy="returns" data-i18n="returns">Returns & exchanges</button><button class="footer-link" type="button" data-policy="care" data-i18n="care">Care guide</button><button class="footer-link" type="button" data-policy="privacy" data-i18n="privacy">Privacy & terms</button></div>
+      <div><h3 data-i18n="custom">Custom order</h3><p data-i18n="footerCustom">A piece shaped for a particular space.</p><button class="text-link" id="footerCustom" type="button" data-i18n="beginRequest">Start a request</button></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> ELISÉ CERAMICS</span></div>
+  </footer>
+
+  <aside class="offer-frame" id="offerFrame" aria-live="polite">
+    <div class="offer-inner">
+      <p class="eyebrow" data-i18n="firstOrder">First order</p>
+      <strong id="offerText">15% off</strong>
+      <p class="offer-code"><span data-i18n="useCode">Use code</span> <b id="offerCode">ELISE15</b></p>
+      <button class="button primary" id="seeOffer" type="button" data-i18n="seeMore">See more</button>
+    </div>
+    <button class="offer-close" id="offerClose" type="button" aria-label="Close offer">×</button>
+  </aside>
+
+  <div class="modal" id="quickModal" aria-hidden="true"><div class="modal-backdrop" data-close="quickModal"></div><div class="modal-panel" id="quickPanel"></div></div>
+  <div class="modal" id="cartModal" aria-hidden="true"><div class="modal-backdrop" data-close="cartModal"></div><div class="drawer" id="cartPanel"></div></div>
+  <div class="modal" id="customModal" aria-hidden="true"><div class="modal-backdrop" data-close="customModal"></div><div class="modal-panel form-panel" id="customPanel"></div></div>
+  <div class="modal" id="policyModal" aria-hidden="true"><div class="modal-backdrop" data-close="policyModal"></div><div class="modal-panel policy-panel" id="policyPanel"></div></div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/store.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
